@@ -5,6 +5,7 @@ using System.Linq;
 using System.Text.Json;
 using System.Threading.Tasks;
 using Infrastructure;
+using Microsoft.AspNetCore.Http;
 
 namespace OVS.Controllers
 {
@@ -111,7 +112,8 @@ namespace OVS.Controllers
         }
 
         [HttpPost]
-        public async Task<IActionResult> EditProfile(User updatedUser)
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> EditProfile(User updatedUser, IFormFile ProfilePicture)
         {
             var user = await _userRepository.GetUserByIdAsync(updatedUser.Id.ToString());
             if (user == null)
@@ -129,6 +131,25 @@ namespace OVS.Controllers
             user.ZipCode = updatedUser.ZipCode;
             user.Country = updatedUser.Country;
 
+            // Handle Profile Picture upload
+            if (ProfilePicture != null && ProfilePicture.Length > 0)
+            {
+                var imagesFolder = Path.Combine(Directory.GetCurrentDirectory(), "wwwroot", "images");
+                if (!Directory.Exists(imagesFolder))
+                {
+                    Directory.CreateDirectory(imagesFolder);
+                }
+
+                var fileName = Guid.NewGuid().ToString() + Path.GetExtension(ProfilePicture.FileName);
+                var filePath = Path.Combine(imagesFolder, fileName);
+
+                using (var stream = new FileStream(filePath, FileMode.Create))
+                {
+                    ProfilePicture.CopyTo(stream);
+                }
+
+                user.ProfilePicture = fileName;
+            }
             if (await _userRepository.UpdateUserAsync(user))
             {
                 HttpContext.Response.Cookies.Append("UserDetails", JsonSerializer.Serialize(user));
