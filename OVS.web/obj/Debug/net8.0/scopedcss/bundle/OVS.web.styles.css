@@ -1,0 +1,98 @@
+/* _content/OVS.web/Views/Admin/_AdminSideLayout.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-oebbuauuxd] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-oebbuauuxd] {
+  color: #0077cc;
+}
+
+.btn-primary[b-oebbuauuxd] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-oebbuauuxd], .nav-pills .show > .nav-link[b-oebbuauuxd] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-oebbuauuxd] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-oebbuauuxd] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-oebbuauuxd] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-oebbuauuxd] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-oebbuauuxd] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+/* _content/OVS.web/Views/Shared/_Layout.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-iv43c4k034] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-iv43c4k034] {
+  color: #0077cc;
+}
+
+.btn-primary[b-iv43c4k034] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-iv43c4k034], .nav-pills .show > .nav-link[b-iv43c4k034] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-iv43c4k034] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-iv43c4k034] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-iv43c4k034] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-iv43c4k034] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-iv43c4k034] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}

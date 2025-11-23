@@ -1,0 +1,35 @@
+D:\OVS\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+D:\OVS\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+D:\OVS\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+D:\OVS\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+D:\OVS\Infrastructure\bin\Debug\net8.0\Core.dll
+D:\OVS\Infrastructure\bin\Debug\net8.0\Core.pdb
+D:\OVS\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+D:\OVS\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\OVS\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+D:\OVS\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+D:\OVS\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+D:\OVS\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+D:\OVS\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+D:\OVS\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+D:\OVS\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+D:\OVS\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+D:\OVS\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\bin\Debug\net8.0\Core.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\bin\Debug\net8.0\Core.pdb
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\obj\Debug\net8.0\Infrastructure.sourcelink.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll

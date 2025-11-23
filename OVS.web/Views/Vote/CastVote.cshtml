@@ -1,0 +1,106 @@
+﻿@model dynamic
+@{
+    ViewData["Title"] = "Cast Vote";
+    Layout = "_UserSidelayout";
+}
+<div class="container mt-5 py-5" style="min-height: 100vh;">
+    <h1 class="mb-5 fw-bolder text-primary text-center">@ViewBag.Title</h1>
+    <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10 col-sm-12">
+            <div class="bg-dark text-white">
+                <div class="card-body">
+                    @if (TempData["Message"] != null)
+                    {
+                        <div class="alert alert-warning">
+                            @TempData["Message"]
+                        </div>
+                        var count = @TempData.Remove("Message");
+                    }
+                    <h4 class="card-title text-success">Election: @ViewBag.ElectionTitle</h4>
+                    <p class="lead">Choose your preferred candidate below:</p>
+
+                    <form method="post" action="@Url.Action("CastVote", "Vote")">
+                        <input type="hidden" name="electionId" value="@ViewBag.ElectionId" />
+
+                        <!-- Table for larger screens -->
+                        <div class="d-none d-md-block">
+                            <table class="table text-white">
+                                <thead>
+                                    <tr>
+                                        <th>Candidate Name</th>
+                                        <th>Party</th>
+                                        <th>Manifesto</th>
+                                        <th>Votes</th>
+                                        <th>Select</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var candidate in Model)
+                                    {
+                                        <tr>
+                                            <td>@candidate.Name</td>
+                                            <td>@candidate.PartyAffiliation</td>
+                                            <td>@candidate.Manifesto</td>
+                                            <td>
+                                                <strong>Votes:</strong> 
+                                                <span id="voteCount-@candidate.CandidateId">@candidate.VoteCount</span>
+                                            </td>
+                                            <td>
+                                                <input type="radio" name="candidateId" value="@candidate.CandidateId" required />
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Cards for smaller screens -->
+                        <div class="d-block d-md-none">
+                            @foreach (var candidate in Model)
+                            {
+                                <div class="card bg-dark text-white mb-3">
+                                    <div class="card-body">
+                                        <h5 class="card-title">@candidate.Name</h5>
+                                        <p class="card-text"><strong>Party:</strong> @candidate.PartyAffiliation</p>
+                                        <p class="card-text"><strong>Manifesto:</strong> @candidate.Manifesto</p>
+                                        <p>
+                                            <strong>Votes:</strong> 
+                                            <span id="voteCount-@candidate.CandidateId">@candidate.VoteCount</span>
+                                        </p>
+                                        <div class="form-check">
+                                            <input type="radio" name="candidateId" value="@candidate.CandidateId" class="form-check-input" required />
+                                            <label class="form-check-label">Select</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                        <button type="submit" class="btn btn-success btn-lg">Submit Vote</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.9/signalr.min.js"></script>
+<script>
+    // Initialize SignalR connection
+    const connection = new signalR.HubConnectionBuilder()
+        .withUrl("/voteHub")
+        .build();
+
+    // Set up the event listener before starting the connection
+    connection.on("ReceiveVoteUpdate", (candidateId, voteCount) => {
+        console.log(`Vote updated for Candidate ID: ${candidateId} with new vote count: ${voteCount}`);
+
+        // Update only the span containing the vote count
+        const voteCountElements = document.querySelectorAll(`#voteCount-${candidateId}`);
+        voteCountElements.forEach(element => {
+            element.textContent = voteCount;
+        });
+    });
+
+    // Start the SignalR connection
+    connection.start().catch(err => console.error("SignalR Connection Error: ", err));
+</script>

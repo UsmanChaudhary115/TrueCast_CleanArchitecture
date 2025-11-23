@@ -1,0 +1,41 @@
+﻿@model List<Core.Entities.Election>
+@{
+    ViewData["Title"] = "Election Management";
+    Layout = "_AdminSideLayout";
+}
+
+<div class="container py-5">
+    <h1 class="fw-bold text-primary text-center mb-4">Election Management</h1>
+
+    <!-- Search Box -->
+    <div class="mb-4">
+        <div class="input-group">
+            <input type="text" id="searchQuery" class="form-control" placeholder="Search by name or summary..." />
+            <button id="searchButton" class="btn-custom">Search</button>
+        </div>
+    </div>
+
+    <!-- Add New Election Button -->
+    <div class="text-center mb-4">
+        <a asp-action="Create" class="btn btn-success btn-lg">Add New Election</a>
+    </div>
+
+    <!-- Election Table -->
+    <div id="electionResults">
+        @await Html.PartialAsync("_ElectionTablePartial", Model)
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function() {
+            $('#searchButton').click(function() {
+                var query = $('#searchQuery').val();
+                $.get('@Url.Action("GetFilteredElections", "Elections")', { searchQuery: query }, function(result) {
+                    $('#electionResults').html(result);
+                });
+            });
+        });
+    </script>
+}
+

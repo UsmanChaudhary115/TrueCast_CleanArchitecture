@@ -1,0 +1,379 @@
+D:\OVS\OVS.web\bin\Debug\net8.0\appsettings.Development.json
+D:\OVS\OVS.web\bin\Debug\net8.0\appsettings.json
+D:\OVS\OVS.web\bin\Debug\net8.0\OVS.web.staticwebassets.runtime.json
+D:\OVS\OVS.web\bin\Debug\net8.0\OVS.web.staticwebassets.endpoints.json
+D:\OVS\OVS.web\bin\Debug\net8.0\OVS.web.exe
+D:\OVS\OVS.web\bin\Debug\net8.0\OVS.web.deps.json
+D:\OVS\OVS.web\bin\Debug\net8.0\OVS.web.runtimeconfig.json
+D:\OVS\OVS.web\bin\Debug\net8.0\OVS.web.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\OVS.web.pdb
+D:\OVS\OVS.web\bin\Debug\net8.0\Azure.Core.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Azure.Identity.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Humanizer.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.WebEncoders.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.ClientModel.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.CodeDom.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Memory.Data.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Net.WebSockets.WebSocketProtocol.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Text.Json.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Application.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Core.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Infrastructure.dll
+D:\OVS\OVS.web\bin\Debug\net8.0\Application.pdb
+D:\OVS\OVS.web\bin\Debug\net8.0\Core.pdb
+D:\OVS\OVS.web\bin\Debug\net8.0\Infrastructure.pdb
+D:\OVS\OVS.web\obj\Debug\net8.0\OVS.web.csproj.AssemblyReference.cache
+D:\OVS\OVS.web\obj\Debug\net8.0\OVS.web.GeneratedMSBuildEditorConfig.editorconfig
+D:\OVS\OVS.web\obj\Debug\net8.0\OVS.web.AssemblyInfoInputs.cache
+D:\OVS\OVS.web\obj\Debug\net8.0\OVS.web.AssemblyInfo.cs
+D:\OVS\OVS.web\obj\Debug\net8.0\OVS.web.csproj.CoreCompileInputs.cache
+D:\OVS\OVS.web\obj\Debug\net8.0\OVS.web.MvcApplicationPartsAssemblyInfo.cache
+D:\OVS\OVS.web\obj\Debug\net8.0\OVS.web.RazorAssemblyInfo.cache
+D:\OVS\OVS.web\obj\Debug\net8.0\OVS.web.RazorAssemblyInfo.cs
+D:\OVS\OVS.web\obj\Debug\net8.0\scopedcss\Views\Admin\_AdminSideLayout.cshtml.rz.scp.css
+D:\OVS\OVS.web\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\OVS\OVS.web\obj\Debug\net8.0\scopedcss\bundle\OVS.web.styles.css
+D:\OVS\OVS.web\obj\Debug\net8.0\scopedcss\projectbundle\OVS.web.bundle.scp.css
+D:\OVS\OVS.web\obj\Debug\net8.0\staticwebassets.build.json
+D:\OVS\OVS.web\obj\Debug\net8.0\staticwebassets.development.json
+D:\OVS\OVS.web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\OVS\OVS.web\obj\Debug\net8.0\staticwebassets\msbuild.OVS.web.Microsoft.AspNetCore.StaticWebAssets.props
+D:\OVS\OVS.web\obj\Debug\net8.0\staticwebassets\msbuild.OVS.web.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\OVS\OVS.web\obj\Debug\net8.0\staticwebassets\msbuild.build.OVS.web.props
+D:\OVS\OVS.web\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.OVS.web.props
+D:\OVS\OVS.web\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.OVS.web.props
+D:\OVS\OVS.web\obj\Debug\net8.0\staticwebassets.pack.json
+D:\OVS\OVS.web\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\OVS\OVS.web\obj\Debug\net8.0\OVS.web.csproj.Up2Date
+D:\OVS\OVS.web\obj\Debug\net8.0\OVS.web.dll
+D:\OVS\OVS.web\obj\Debug\net8.0\refint\OVS.web.dll
+D:\OVS\OVS.web\obj\Debug\net8.0\OVS.web.pdb
+D:\OVS\OVS.web\obj\Debug\net8.0\OVS.web.genruntimeconfig.cache
+D:\OVS\OVS.web\obj\Debug\net8.0\ref\OVS.web.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\appsettings.Development.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\appsettings.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\OVS.web.staticwebassets.runtime.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\OVS.web.staticwebassets.endpoints.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\OVS.web.exe
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\OVS.web.deps.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\OVS.web.runtimeconfig.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\OVS.web.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\OVS.web.pdb
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Azure.Core.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Azure.Identity.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Humanizer.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Extensions.WebEncoders.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.ClientModel.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.CodeDom.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Memory.Data.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Net.WebSockets.WebSocketProtocol.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Text.Json.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Application.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Core.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Infrastructure.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Application.pdb
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Core.pdb
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\bin\Debug\net8.0\Infrastructure.pdb
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\OVS.web.csproj.AssemblyReference.cache
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\OVS.web.GeneratedMSBuildEditorConfig.editorconfig
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\OVS.web.AssemblyInfoInputs.cache
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\OVS.web.AssemblyInfo.cs
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\OVS.web.csproj.CoreCompileInputs.cache
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\OVS.web.MvcApplicationPartsAssemblyInfo.cache
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\OVS.web.RazorAssemblyInfo.cache
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\OVS.web.RazorAssemblyInfo.cs
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\OVS.web.sourcelink.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\scopedcss\Views\Admin\_AdminSideLayout.cshtml.rz.scp.css
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\scopedcss\bundle\OVS.web.styles.css
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\scopedcss\projectbundle\OVS.web.bundle.scp.css
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\staticwebassets.build.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\staticwebassets.development.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\staticwebassets\msbuild.OVS.web.Microsoft.AspNetCore.StaticWebAssets.props
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\staticwebassets\msbuild.OVS.web.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\staticwebassets\msbuild.build.OVS.web.props
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.OVS.web.props
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.OVS.web.props
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\staticwebassets.pack.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\OVS.web.csproj.Up2Date
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\OVS.web.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\refint\OVS.web.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\OVS.web.pdb
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\OVS.web.genruntimeconfig.cache
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\OVS.web\obj\Debug\net8.0\ref\OVS.web.dll

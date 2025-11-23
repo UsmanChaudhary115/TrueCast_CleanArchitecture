@@ -1,0 +1,29 @@
+D:\OVS\Core\bin\Debug\net8.0\Core.deps.json
+D:\OVS\Core\bin\Debug\net8.0\Core.runtimeconfig.json
+D:\OVS\Core\bin\Debug\net8.0\Core.dll
+D:\OVS\Core\bin\Debug\net8.0\Core.pdb
+D:\OVS\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+D:\OVS\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\OVS\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\OVS\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\OVS\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\OVS\Core\obj\Debug\net8.0\Core.dll
+D:\OVS\Core\obj\Debug\net8.0\refint\Core.dll
+D:\OVS\Core\obj\Debug\net8.0\Core.pdb
+D:\OVS\Core\obj\Debug\net8.0\Core.genruntimeconfig.cache
+D:\OVS\Core\obj\Debug\net8.0\ref\Core.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Core\bin\Debug\net8.0\Core.deps.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Core\bin\Debug\net8.0\Core.runtimeconfig.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Core\bin\Debug\net8.0\Core.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Core\bin\Debug\net8.0\Core.pdb
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Core\obj\Debug\net8.0\Core.sourcelink.json
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Core\obj\Debug\net8.0\Core.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Core\obj\Debug\net8.0\refint\Core.dll
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Core\obj\Debug\net8.0\Core.pdb
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Core\obj\Debug\net8.0\Core.genruntimeconfig.cache
+D:\6th semester\Software Constrruction & Design\Homework\se22-scd-oc-clean-architechture-Usman-f22m015\Core\obj\Debug\net8.0\ref\Core.dll

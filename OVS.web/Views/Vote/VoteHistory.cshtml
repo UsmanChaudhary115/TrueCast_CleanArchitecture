@@ -1,0 +1,73 @@
+﻿@model List<Core.Entities.VoteHistory>
+
+@{
+    ViewBag.Title = "My Vote History";
+    Layout = "_UserSidelayout";
+}
+
+<div class="container mt-5 mb-5 text-center py-5 text-light" style="min-height: 80vh;">
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <div class="text-center">
+                <h1 class="text-primary"><strong>@ViewBag.Title</strong></h1>
+            </div>
+            <div class="card-body">
+                @if (Model == null || !Model.Any())
+                {
+                    <p class="text-center text-muted lead">You have not participated in any elections yet.</p>
+                }
+                else
+                {
+                    <!-- Table view for larger screens -->
+                    <div class="d-none d-md-block">
+                        <table class="table table-hover table-bordered mt-4">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Election</th>
+                                    <th>Candidate</th>
+                                    <th>Date & Time</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var vote in Model)
+                                {
+                                    <tr class="table-primary">
+                                        <td>@vote.ElectionTitle</td>
+                                        <td>@vote.CandidateName</td>
+                                        <td>@vote.VoteDateTime.ToString("MMM dd, yyyy HH:mm")</td>
+                                        <td>
+                                            <span class="badge @(vote.Status == "Valid" ? "bg-success" : "bg-danger")">
+                                                @vote.Status
+                                            </span>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Card view for small screens -->
+                    <div class="d-md-none">
+                        @foreach (var vote in Model)
+                        {
+                            <div class="card mb-3 bg-dark text-light">
+                                <div class="card-body">
+                                    <h5 class="card-title text-primary">@vote.ElectionTitle</h5>
+                                    <p class="card-text"><strong>Candidate:</strong> @vote.CandidateName</p>
+                                    <p class="card-text"><strong>Date & Time:</strong> @vote.VoteDateTime.ToString("MMM dd, yyyy HH:mm")</p>
+                                    <p class="card-text">
+                                        <strong>Status:</strong>
+                                        <span class="badge @(vote.Status == "Valid" ? "bg-success" : "bg-danger")">
+                                            @vote.Status
+                                        </span>
+                                    </p>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
